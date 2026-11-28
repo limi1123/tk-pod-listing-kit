@@ -1,0 +1,41 @@
+{
+  "style": "Crewneck pullover sweatshirt",
+  "fit": "Unisex",
+  "sizes": [
+    "S",
+    "M",
+    "L",
+    "XL",
+    "2XL",
+    "3XL",
+    "4XL",
+    "5XL"
+  ],
+  "fabric_groups": [
+    {
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "2XL",
+        "3XL"
+      ],
+      "composition": "85% cotton, 15% polyester"
+    },
+    {
+      "sizes": [
+        "4XL",
+        "5XL"
+      ],
+      "composition": "60% cotton, 40% polyester",
+      "fleece_interior": true
+    }
+  ],
+  "construction": "This long-sleeve pullover features a crew neckline, dropped shoulders, and ribbed cuffs and hem.",
+  "size_guidance": "Compare the chest width, shoulder width, and length in the size chart with a sweatshirt you already own. Choose a size based on your measurements and preferred fit.",
+  "measurement_tolerance": "1–2 cm",
+  "sleeves": "Long sleeves with dropped shoulders",
+  "finish": "Ribbed cuffs and hem",
+  "care": "Hand wash or machine wash at a temperature no higher than 45°C (113°F). Avoid extended soaking and do not bleach. Follow the garment’s care label."
+}
